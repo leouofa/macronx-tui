@@ -20,9 +20,45 @@ MacronX aggregates intelligence signals across news feeds, social platforms, aud
 
 ## Requirements
 
-- Rust 2021 toolchain
 - A running [MacronX](https://github.com/macron1-automations/macronx) API
 - `MACRONX_API_TOKEN` and `MACRONX_API_URL` set in your environment
+- (Optional) Rust 2021 toolchain (only needed if building from source)
+
+## Installation on macOS
+
+### Quick Install (One-Liner)
+
+Download the release binary directly into `~/.local/bin` and make it executable:
+
+```bash
+mkdir -p ~/.local/bin && \
+curl -fsSL https://github.com/macron1-automations/macronx-tui/releases/download/v1.0.1/macronx-tui -o ~/.local/bin/macronx-tui && \
+chmod +x ~/.local/bin/macronx-tui
+```
+
+### PATH Setup
+
+Ensure `~/.local/bin` is in your `$PATH`. If needed, add this line to your shell configuration (`~/.zshrc` or `~/.bashrc`):
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+### macOS Gatekeeper Note
+
+If macOS flags or blocks execution of the unnotarized binary, clear the quarantine attribute:
+
+```bash
+xattr -d com.apple.quarantine ~/.local/bin/macronx-tui
+```
+
+### Building from Source
+
+Alternatively, compile from source:
+
+```bash
+cargo build --release
+```
 
 ## Usage
 
