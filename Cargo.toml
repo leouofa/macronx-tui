@@ -4,9 +4,13 @@ version = "1.0.1"
 edition = "2021"
 description = "A fast, keyboard-driven terminal user interface for MacronX OSINT pipeline"
 license = "MIT"
+readme = "README.md"
 repository = "https://github.com/macron1-automations/macronx-tui"
-documentation = "https://github.com/macron1-automations/macronx-tui"
-homepage = "https://github.com/macron1-automations/macronx-tui"
+keywords = ["tui", "terminal", "ratatui", "osint"]
+categories = ["command-line-utilities"]
+exclude = [
+    ".cursor/",
+]
 
 [[bin]]
 name = "macronx-tui"
